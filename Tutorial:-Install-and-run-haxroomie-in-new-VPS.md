@@ -80,7 +80,7 @@ screen -S haxroomie
 
 Now you are controlling the newly created screen session.
 
-To exit the session press `Ctrl-d`.
+To exit the session press `Ctrl-a d`.
 
 To resume the session execute:
 ```
