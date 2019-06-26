@@ -1,0 +1,7 @@
+- [autoStart](https://github.com/morko/haxroomie/wiki/Options-in-the-haxroomie-config#autostart)
+- [roomName](https://github.com/morko/haxroomie/wiki/Options-in-the-haxroomie-config#roomName)
+- [roomName](https://github.com/morko/haxroomie/wiki/Options-in-the-haxroomie-config#roomName)
+- [roomName](https://github.com/morko/haxroomie/wiki/Options-in-the-haxroomie-config#roomName)
+- [roomName](https://github.com/morko/haxroomie/wiki/Options-in-the-haxroomie-config#roomName)
+- [roomName](https://github.com/morko/haxroomie/wiki/Options-in-the-haxroomie-config#roomName)
+- [roomName](https://github.com/morko/haxroomie/wiki/Options-in-the-haxroomie-config#roomName)
