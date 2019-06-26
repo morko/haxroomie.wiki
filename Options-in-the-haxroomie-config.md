@@ -74,6 +74,18 @@ e.g.
 geo: { code: 'eu', lat: '52.5192', lon: '13.4061' }
 ```
 
+## `token`
+
+You can give the token needed to open the rooms in the config.
+This is useful if you are testing something and need to restart
+the rooms often or if you wish to load it from an environment
+variable
+
+e.g.
+```js
+token: "thr1.AAAAAF0TeK7u5GEoncvMdA.9OxaBO75kJY"
+```
+
 ## `repositories`
 
 Array of plugin repositories to load.
