@@ -1,3 +1,4 @@
+#### [CHANGELOG](https://github.com/morko/haxroomie/wiki/Changelog)
 #### [Tutorial: Install and run haxroomie in new VPS](https://github.com/morko/haxroomie/wiki/Tutorial:-Install-and-run-haxroomie-in-new-VPS)
 #### [Options in the haxroomie config](https://github.com/morko/haxroomie/wiki/Options-in-the-haxroomie-config)
 - [autoStart](https://github.com/morko/haxroomie/wiki/Options-in-the-haxroomie-config#autostart)
