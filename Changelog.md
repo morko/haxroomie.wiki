@@ -14,7 +14,9 @@
 
 #### New features (CLI)
 
-- Can now "hot load" the config using `reload` command if only `repositories`, `pluginConfig` and/or `plugins` are changed. This means that you can change the plugin configurations without restarting the room.
+- Can now "hot load" the config using `reload` command if only `repositories` and/or `pluginConfig` are changed. This means that you can change the plugin configurations without restarting the room.
+- The `plugins` option "overrides" the `pluginConfig` so that plugins will get loaded from the filesystem if both options contain the same plugin. The configurations in `pluginConfig` now affect the `plugins` loaded from filesystem.
+- Can use `roomScript` with `plugins`.
 - users can now give the token in the config file using `token` option
 - when opening rooms the token will be reused until it becomes invalid
 - `reload` command now gives better user feedback
