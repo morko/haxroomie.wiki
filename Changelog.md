@@ -1,5 +1,53 @@
 # Changelog
 
+### 1.1.0 (not yet released)
+
+#### Potentially breaking changes
+
+- Config is now loaded from `~/.haxroomie/config.js` by default. If `~/.haxroomie/config.js` does not exist, one is created from an example config.
+- The `user-data-dir` is now loaded from `~/.haxroomie/user-data-dir` by default. Copy your `user-data-dir` there or use the `-d` argument for haxroomie if you have some data you do not want to loose.
+- The `banlist` command is now hidden in CLI unless you load the `hr/kickban` plugin from [my plugin repository](https://github.com/morko/hhm-sala-plugins) (also the commands in the room won't exist if this plugin is not loaded)
+- In API the `RoomController.openRoom` method now throws an Error if it fails to open the room.
+- The API of `RoomController` has changed so that now the methods can throw bunch of custom errors for better error handling. Please review the new API at [documentation website](https://morko.github.io/haxroomie/RoomController.html).
+
+\* *`~` is a shorthand for users home directory in Linux*
+
+#### New features (CLI)
+
+- Can now "hot load" the config using `reload` command if only `repositories`, `pluginConfig` and/or `plugins` are changed. This means that you can change the plugin configurations without restarting the room.
+- users can now give the token in the config file using `token` option
+- when opening rooms the token will be reused until it becomes invalid
+- `reload` command now gives better user feedback
+- users can now also use plugins with the `roomScript` option
+  - only the default plugins will be disabled
+- tried to elaborate what is a room id in `help`
+- support using `.env` file in projects root directory to be able to set environment variables
+
+#### Fixed bugs (CLI)
+
+- cleaned up logging
+- removed the `eval` command because of parsing the JavaScript from CLI was buggy
+- updated the example configs to not enable the roles plugin by default, because it could be potentially dangerous if user did not change the passwords
+- updated and cleaned up example configs
+
+#### New features (API)
+
+- added `name` property to `PluginData` type
+- added new type: `PluginDef`
+- added new method: `RoomController.hasPlugin`
+- added new method: `RoomController.addPlugin`
+- added new method: `RoomController.addRepository`
+- added new method: `RoomController.getRepositories`
+- added new method: `RoomController.clearRepositories`
+- added new method: `RoomController.setPluginConfig`
+- added new method: `RoomController.getPluginConfig`
+- added more tests
+
+#### Fixed bugs (API)
+
+- if `RoomController.openRoom` failed the room might still be left open
+- updated `RoomController` documentation and added documentation for missing properties
+
 #### 1.0.5
 
 ##### Fixed bugs (CLI)
