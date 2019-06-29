@@ -14,7 +14,7 @@
 
 #### New features (CLI)
 
-- Can now "hot load" the config using `reload` command if only `repositories` and/or `pluginConfig` are changed. This means that you can change the plugin configurations without restarting the room.
+- Can now "hot load" the config using `reload` command if only `pluginConfig` is changed. This means that you can change the plugin configurations without restarting the room.
 - The `plugins` option "overrides" the `pluginConfig` so that plugins will get loaded from the filesystem if both options contain the same plugin. The configurations in `pluginConfig` now affect the `plugins` loaded from filesystem.
 - Can use `roomScript` with `plugins`.
 - users can now give the token in the config file using `token` option
@@ -40,7 +40,6 @@
 - added new method: `RoomController.addPlugin`
 - added new method: `RoomController.addRepository`
 - added new method: `RoomController.getRepositories`
-- added new method: `RoomController.clearRepositories`
 - added new method: `RoomController.setPluginConfig`
 - added new method: `RoomController.getPluginConfig`
 - added more tests
@@ -49,6 +48,7 @@
 
 - if `RoomController.openRoom` failed the room might still be left open
 - updated `RoomController` documentation and added documentation for missing properties
+- do not close the page on ´open-room-error` when `NODE_ENV === development'
 
 #### 1.0.6
 
