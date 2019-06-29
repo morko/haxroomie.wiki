@@ -50,6 +50,12 @@
 - if `RoomController.openRoom` failed the room might still be left open
 - updated `RoomController` documentation and added documentation for missing properties
 
+#### 1.0.6
+
+##### Fixed bugs (CLI)
+
+- Fixed hiding the unuseful error messages at startup.
+ 
 #### 1.0.5
 
 ##### Fixed bugs (CLI)
